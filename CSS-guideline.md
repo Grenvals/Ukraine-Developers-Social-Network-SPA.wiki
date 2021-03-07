@@ -98,6 +98,7 @@ style
  - **_footer.sass** - define the style of the footer area.
 
 ### 📦Object
+ All repeating visual patterns throughout the site are defined as Objects.
 
 
 
