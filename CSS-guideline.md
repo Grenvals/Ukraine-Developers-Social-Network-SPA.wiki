@@ -57,8 +57,12 @@ style
 ```
 ### 🧶Foundation
  Manages default style of the entire site
- - **_reset.sass** - Defines css to reset the default style of the browser
- - **_base.sass** - Defines style, which is the basic foundation when constructing a site 
+
+| File        | Contains      | 
+| ------------|:--------------| 
+| **_reset.sass** | Defines css to reset the default style of the browser. |
+| **_base.sass**  | Defines style, which is the basic foundation when constructing a site.   | 
+
  - Basically, the style should be defined in the tag itself.
  - Keep in mind that it will be minimally displayed even without a class.
 
@@ -85,17 +89,12 @@ style
     height:50px
 ```
 
- - **_header.sass** - defines the style of the header. + 
-   - **l-nav.sass** - depending on the screen structure, nav may be included in l-header as p-nav, but if the outline of l- is easier to do, Layout is okay.
-
- - **_main.sass** - defines a common style for the main content area
-
-   - Offsets and margins for fixed headers, etc.
-   - Here, only the common top, bottom, left, and right margins are defined.
-
- - **_container.sass** - specifies the content width in the main area of the site.
-
- - **_footer.sass** - define the style of the footer area.
+| File                | Contains      | 
+| ------------------- |:--------------| 
+| **_header.sass**    | Defines the style of the header. <br/>   **l-nav.sass** - depending on the screen structure, nav may be included in l-header as p-nav, but if the outline of l- is easier to do, Layout is okay. |
+| **_main.sass**      | Defines a common style for the main content area  <br/>   - Offsets and margins for fixed headers, etc.  <br/>  - Here, only the common top, bottom, left, and right margins are defined.| 
+| **_container.sass** | Specifies the content width in the main area of the site.      | 
+| **_footer.sass**    | Define the style of the footer area.      | 
 
 ### 📦Object
  All repeating visual patterns throughout the site are defined as Objects.
