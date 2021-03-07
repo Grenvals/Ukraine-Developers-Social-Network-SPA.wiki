@@ -2,7 +2,7 @@
 
 # CSS guideline
 
-# <p align=center>ffffffffff <p>
+ <h1 align=center>ffffffffff <h1>
 
 [Review](images/css-guideline/image-1.png)
 
