@@ -13,7 +13,7 @@
       - [Project](#Project)
       - [Difference between Component and Project](#Difference-between-Component-and-Project)
       - [Utility](#Utility)
-  - [File names ](#File-names)
+  - [Naming rules for files and classes](#Naming-rules-for-files-and-classes)
   - **BEM**
 
 ## FLOCSS 
