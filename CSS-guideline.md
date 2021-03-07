@@ -21,23 +21,33 @@
 
 ```
 style
-   └── foundation            /* Manages the default style of the entire site
+   └── foundation                /* Manages the default style of the entire site
    |     ├── _reset.sass
    |     ├── _base.sass
-   |     ├── _variable.sass  /* Variables that can be used throughout the site
-   |     └── _mixins.sass    /* Manages mixns that can be used throughout the site
-   └── layout                /* Manages areas that make up each page and common to the entire site
+   |     ├── _variable.sass      /* Variables that can be used throughout the site
+   |     └── _mixins.sass        /* Manages mixns that can be used throughout the site
+   └── layout                    /* Manages areas that make up each page and common to the entire site
    |     ├── _base.sass
    |     ├── _variable.sass   
    |     └── _mixins.sass    
-   └── object                /* Manages modules with reusable throughout the entire site patterns
-   |     ├── component
-   |     ├── project   
-   |     └── utility    
+   └── object                    /* Manages modules with reusable throughout the entire site patterns
+         ├── component           /* Manages small units of modules (buttons, etc.)
+         |     ├── button.sass
+         |     ├── card.sass
+         |     ... 
+         ├── project             /* Manages a big unit module composed of several ↑ components and other elements
+         |     ├── _card.sass
+         |     ├── _profile.sass 
+               ...   
+         ├── utility             /* Manages styles that cannot be solved by Component and Project modifiers (patterns) and useful classes for adjustment.
+         |     ├── _utility.sass
+         |     ├── _color.sass 
+         |     ├── _margin.sass 
+         |     └── _padding.sass     
+         └── theme               /* Color switching by theme, different colors for page units 
+               ├── _blue.sass
+               ...
    
-   
-  
-    
 ```
  
 
