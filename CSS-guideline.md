@@ -146,9 +146,9 @@ In other words:
 
           - Since Component must be treated as a Project (aggregate), it is recommended to give the class name  that represents the hierarchy to the text or icon class name as a Project.  
 
-              - Example** (when changing the material, assume that sushi is a component) </br>
+          - Example** (when changing the material, assume that sushi is a component) </br>
 
-                  [![Review](images/css-guideline/image-1.png)](images/css-guideline/image-1.png)
+              [![Review](images/css-guideline/image-1.png)](images/css-guideline/image-1.png)
 
       
 
