@@ -10,7 +10,8 @@
     - [Layout](#Layout)
     - [Object](#Object)
       - [Component](#Component)
-      - [Foundation](#Foundation)
+      - [Project](#Project)
+      - [Difference between Component and Project](#Difference-between-Component-and-Project)
   - **BEM**
 
 ## FLOCSS 
@@ -130,6 +131,18 @@ style
          - The flexbox layout system (row, col etc. in Bootstrap4) seems to be managed as Layout, but it is managed as Component.
          - The reason is that it is not always a common area on each page.
          - Container is definitely on the page, but the row is not always there. It comes out without regularity, so don't make it Layout.
+
+  - #### 🧰Project
+     - Flexbox layout system is also componentized. 
+     - Manages what is composed of several Components and elements that do not correspond to them.
+In other words: 
+         - when you want to collect small units of Components and treat them as one Object
+         - when the Object is too large to be a Component 
+
+  - #### 🧰🥝 Difference between Component and Project
+
+
+
 
 
 
