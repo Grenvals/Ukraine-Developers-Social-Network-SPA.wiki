@@ -139,7 +139,9 @@ In other words:
          - when you want to collect small units of Components and treat them as one Object
          - when the Object is too large to be a Component 
 
-  - #### 🧰🥝Difference between Component and Project
+  - #### 🧰🥝Difference between Component and Project 
+      - Difference between Component and Project - [Ozlink LAB | Marketing Agency Co., Ltd. Oz link](https://www.ozlink.co.jp/lab/1050/)
+      - Problems and solutions in CSS design using FLOCSS - [Qiita](https://qiita.com/uggds/items/d904b2f9a103c37a25fa)
 
 
 
