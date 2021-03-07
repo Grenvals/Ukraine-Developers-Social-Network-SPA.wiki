@@ -55,14 +55,36 @@ style
                ...
    
 ```
-### Foundation
+### 🧶Foundation
  Manages default style of the entire site
  - **_reset.sass** - Defines css to reset the default style of the browser
  - **_base.sass** - Defines style, which is the basic foundation when constructing a site 
+ - Basically, the style should be defined in the tag itself.
+ - Keep in mind that it will be minimally displayed even without a class.
 
- *Basically, the style should be defined in the tag itself.
+### 📗 Layout
+ Manages the styles of headers, main content areas, sidebars, footers, etc., that make up each page, for each area.
+ - Define the style for the layout as seen from the entire page
+ - Only the outer frame is defined. Do not include child elements as much as possible
+ - The contents of the header and footer are defined by p-
+```sass
+//Style for layout as seen from the entire page
 
- *Keep in mind that it will be minimally displayed even without a class.
+.l-header
+  position: fixed
+  top: 0
+  left: 0
+  z-index: 100
+  width: 100%
+
+//Style of the header part
+.p-header
+  display: flex
+  &__logo
+    width:100px
+    height:50px
+```
+
 
 
  
