@@ -1,8 +1,6 @@
 [![Review](images/logo.png)](images/logo.png)
 
-# CSS guideline
-
- <h1 align=center>ffffffffff <h1>
+ <h1 align=center>CSS guideline<h1>
 
 [Review](images/css-guideline/image-1.png)
 
