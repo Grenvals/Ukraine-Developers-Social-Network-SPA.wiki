@@ -286,7 +286,7 @@ In other words:
        button.c-button.c-button--blue.c-button--small
         ``` 
   ### Classes for use with JavaScript
-   - You should put 'is-' in prefix and define it.
+   - You should put **'is-'** in prefix and define it.
    - In this case, in order to prevent the style from being applied to changes to other Objects, **do not define the style in is-click itself, but always define the style in .c-button.is-click**.
 
        ```sass 
