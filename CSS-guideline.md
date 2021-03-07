@@ -62,7 +62,7 @@ style
  - Basically, the style should be defined in the tag itself.
  - Keep in mind that it will be minimally displayed even without a class.
 
-### 📗 Layout
+### 📗Layout
  Manages the styles of headers, main content areas, sidebars, footers, etc., that make up each page, for each area.
  - Define the style for the layout as seen from the entire page
  - Only the outer frame is defined. Do not include child elements as much as possible
@@ -97,7 +97,7 @@ style
 
  - **_footer.sass** - define the style of the footer area.
 
-### 📦 Object
+### 📦Object
 
 
 
