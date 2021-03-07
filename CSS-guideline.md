@@ -13,7 +13,7 @@
       - [Project](#Project)
       - [Difference between Component and Project](#Difference-between-Component-and-Project)
       - [Utility](#Utility)
-  - [Names for files and classes](#Names-for-files-and-classes)
+  - [File names ](#File-names)
   - **BEM**
 
 ## FLOCSS 
@@ -168,7 +168,35 @@ In other words:
        - Not all margins should be added in the Utility class.
        - It should only serve as an aid. Used when there are few elements to define as Project or when use component alone.
 
-## 🗳Names for files and classes
+## 🗳Naming rules for files and classes
+   - Filenames start with a **(_) underscore**, according to the rails asset pipeline style.
+
+       ```
+       //File name
+       _header.sass
+       _footer.sass
+       _button.sass
+       _card.sass
+       ```
+   - **Prefix** - Put a prefix with **{initial letter} +- (hyphen)** in the class name to make it easier to judge which one is which, such as **l- for layout** and **c- for Component**.
+
+       ```
+       //class name
+       .l-header
+       .l-footer
+       .c-button
+       .p-card
+       ```
+   - Do not use abbreviations and short names. The names should reflect the purpose of the component and be understandable. 
+
+       ```
+       //bad
+       .c-nb
+
+       //good
+       .c-navigation-bar
+       ```
+
 
       
 
