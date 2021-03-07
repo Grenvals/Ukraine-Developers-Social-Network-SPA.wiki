@@ -1,7 +1,7 @@
 # CSS guideline
 
-[![Review](images/css-guideline/logo.png)](images/logo.png)
-
+[![Review](images/logo.png)](images/logo.png)
+[![Review](images/logo.png)](images/logo.png)
 
 [Review](images/css-guideline/image-1.png)
 
