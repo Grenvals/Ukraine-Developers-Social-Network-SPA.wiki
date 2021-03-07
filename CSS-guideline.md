@@ -103,7 +103,7 @@ style
 
 ### 📦Object
  All repeating visual patterns throughout the site are defined as Objects.
-  - #### 🥝Component
+  - #### Component
      - Defines a small unit module as a reusable pattern.
          ```
           _button.sass
@@ -135,14 +135,14 @@ style
          - The reason is that it is not always a common area on each page.
          - Container is definitely on the page, but the row is not always there. It comes out without regularity, so don't make it Layout.
 
-  - #### 🧰Project
+  - #### Project
      - Flexbox layout system is also componentized. 
      - Manages what is composed of several Components and elements that do not correspond to them.
 In other words: 
          - when you want to collect small units of Components and treat them as one Object
          - when the Object is too large to be a Component 
 
-  - #### 🧰🥝Difference between Component and Project 
+  - #### Difference between Component and Project 
       - Difference between Component and Project - [Ozlink LAB | Marketing Agency Co., Ltd. Oz link](https://www.ozlink.co.jp/lab/1050/)
       - Problems and solutions in CSS design using FLOCSS - [Qiita](https://qiita.com/uggds/items/d904b2f9a103c37a25fa)
       - **Let’s suppose a small unit be a Component and a collection of Components to be a Project.**
@@ -157,7 +157,7 @@ In other words:
 
               [![Review](images/css-guideline/image-2.png)](images/css-guideline/image-2.png)
 
-  - #### ⚙️Utility 
+  - #### Utility 
       ```
       _hidden.sass
       _color.sass
@@ -199,10 +199,11 @@ In other words:
        ```
 ## 🏢BEM
 
-  ### 🟩Introduction
+  ### Introduction
    BEM (Block, Element, Modifier) is a component-based approach to web development. The idea behind it is to divide the user interface into independent blocks. This makes interface development easy and fast even with a complex UI, and it allows reuse of existing code without copying and pasting. 
-    - BEM Quick start - [Introduction](https://en.bem.info/methodology/quick-start/)
-
+   - BEM Quick start - [Introduction](https://en.bem.info/methodology/quick-start/)
+   - Differences in naming conventions between BEM and MindBEMding - [MindBEMding](https://shinkufencer.hateblo.jp/entry/2018/11/05/184131)
+  ### Base form
 
       
 
