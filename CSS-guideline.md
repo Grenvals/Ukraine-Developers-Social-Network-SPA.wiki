@@ -275,6 +275,16 @@ In other words:
        ```  
 
   ### Modifier 
+   - You can add up to two modifier classes.
+
+       ```sass
+       <!--Button-->
+       button.c-button
+
+       <!--Button color difference + size difference modifier-->
+       button.c-button.c-button--blue.c-button--small
+        ``` 
+
 
 
 
