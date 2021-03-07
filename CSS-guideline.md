@@ -1,10 +1,9 @@
 [![Review](images/logo.png)](images/logo.png)
 
-```HTML
 <h1 align=center>CSS guideline<h1>
 ### Review
 
-```
+[Review](images/css-guideline/image-1.png)
 
 ```javascript
 // погано
