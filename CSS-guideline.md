@@ -139,7 +139,7 @@ In other words:
          - when you want to collect small units of Components and treat them as one Object
          - when the Object is too large to be a Component 
 
-  - #### 🧰🥝 Difference between Component and Project
+  - #### 🧰🥝Difference between Component and Project
 
 
 
