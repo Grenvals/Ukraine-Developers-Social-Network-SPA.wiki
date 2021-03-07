@@ -1,7 +1,5 @@
+[![Review](images/logo.png)](images/logo.png)
 # CSS guideline
-
-[![Review](images/logo.png)](images/logo.png)
-[![Review](images/logo.png)](images/logo.png)
 
   <p align=center>ffffffffff <p>
 
