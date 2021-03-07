@@ -13,7 +13,7 @@
       - [Project](#Project)
       - [Difference between Component and Project](#Difference-between-Component-and-Project)
       - [Utility](#Utility)
-    - [Names for files and classes](#Names-for-files-and-classes)
+  - [Names for files and classes](#Names-for-files-and-classes)
   - **BEM**
 
 ## FLOCSS 
@@ -168,10 +168,7 @@ In other words:
        - Not all margins should be added in the Utility class.
        - It should only serve as an aid. Used when there are few elements to define as Project or when use component alone.
 
-
-
-
-### 🗳Names for files and classes
+## 🗳Names for files and classes
 
       
 
