@@ -143,7 +143,7 @@ In other words:
       - Difference between Component and Project - [Ozlink LAB | Marketing Agency Co., Ltd. Oz link](https://www.ozlink.co.jp/lab/1050/)
       - Problems and solutions in CSS design using FLOCSS - [Qiita](https://qiita.com/uggds/items/d904b2f9a103c37a25fa)
       - **Let’s suppose a small unit be a Component and a collection of Components to be a Project.**
-Since Component must be treated as a Project (aggregate), it is recommended to give the class name  that represents the hierarchy to the text or icon class name as a Project.  
+      - Since Component must be treated as a Project (aggregate), it is recommended to give the class name  that represents the hierarchy to the text or icon class name as a Project.  
           - Example** (when changing the material, assume that sushi is a component) </br>
               [![Review](images/css-guideline/image-1.png)](images/css-guideline/image-1.png)
 
