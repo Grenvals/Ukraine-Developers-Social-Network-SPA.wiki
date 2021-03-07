@@ -2,6 +2,8 @@
 
 [![Review](images/css-guideline/image-1.png)](images/css-guideline/image-1.png)
 
+[Review](images/css-guideline/image-1.png)
+
 ```javascript
 // погано
 class Jedi {
