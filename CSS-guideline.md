@@ -3,6 +3,23 @@
 <h1 align=center>CSS guideline<h1>
 
 ## Review
+  - [FLOCSS](#FLOCSS)
+    - [Basic concept](#Basic-concept)
+## FLOCSS 
+
+  ### Basic concept 
+
+   **Foundation Layout Object CSS** - 
+   CSS design concept that takes advantage of OOCSS, BEM, and SMACSS.
+   CSS design concept often used in Japan devised by Hiroki tani(@hiloki
+   hiloki/flocss : CSS organization methodology. 
+   - [Documentation FLOCSS](https://www.google.com/url?q=https://github.com/hiloki/flocss/blob/master/README_eng.md&sa=D&source=editors&ust=1615109897808000&usg=AOvVaw0qXRZEpJyEK9JAdo1OLadO) 
+   - [Introduction to FLOCSS(Video)]()
+
+
+ 
+
+
 
 [Review](images/css-guideline/image-1.png)
 
