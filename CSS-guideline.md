@@ -71,6 +71,7 @@ style
  - Define the style for the layout as seen from the entire page
  - Only the outer frame is defined. Do not include child elements as much as possible
  - The contents of the header and footer are defined by p-
+
 ```sass
 //Style for layout as seen from the entire page
 
@@ -98,7 +99,7 @@ style
 
 ### 📦Object
  All repeating visual patterns throughout the site are defined as Objects.
-  - **Component**
+  - #### 🥝Component
      - Defines a small unit module as a reusable pattern.
          ```
           _button.sass
@@ -125,6 +126,10 @@ style
              margin-bottom: 30px
              margin-left: 20px
          ```
+     - Flexbox layout system is also componentized. 
+         - The flexbox layout system (row, col etc. in Bootstrap4) seems to be managed as Layout, but it is managed as Component.
+         - The reason is that it is not always a common area on each page.
+         - Container is definitely on the page, but the row is not always there. It comes out without regularity, so don't make it Layout.
 
 
 
