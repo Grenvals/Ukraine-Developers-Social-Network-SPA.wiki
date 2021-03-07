@@ -3,21 +3,27 @@
 <h1 align=center>CSS guideline<h1>
 
 ## Review
-  - FLOCSS
+  - **FLOCSS**
     - [Basic concept](#Basic-concept)
     - [File structure](#File-structure)
+    - [Foundation](#Foundation)
+    - [Foundation](#Foundation)
+    - [Foundation](#Foundation)
+    - [Foundation](#Foundation)
+    - [Foundation](#Foundation)
+  - **BEM**
 
 ## FLOCSS 
 
-  ### 🌎 Basic concept 
+### 🌎 Basic concept 
 
    **Foundation Layout Object CSS** - 
-   CSS design concept that takes advantage of OOCSS, BEM, and SMACSS.
+   design concept that takes advantage of OOCSS, BEM, and SMACSS.
    CSS design concept often used in Japan devised by [Hiroki tani](https://twitter.com/hiloki) CSS organization methodology. 
    - FLOCSS documentation - [Github](https://www.google.com/url?q=https://github.com/hiloki/flocss/blob/master/README_eng.md&sa=D&source=editors&ust=1615109897808000&usg=AOvVaw0qXRZEpJyEK9JAdo1OLadO) 
    - Introduction to FLOCSS - [Youtube](https://www.youtube.com/watch?v=5xm8bOTr8LI)
 
-  ### 📂 File structure
+### 📂 File structure
 
 ```
 style
@@ -49,6 +55,14 @@ style
                ...
    
 ```
- 
+### Foundation
+ Manages default style of the entire site
+ - **_reset.sass** - Defines css to reset the default style of the browser
+ - **_base.sass** - Defines style, which is the basic foundation when constructing a site 
+
+ *Basically, the style should be defined in the tag itself.
+
+ *Keep in mind that it will be minimally displayed even without a class.
+
 
  
