@@ -157,6 +157,19 @@ In other words:
               [![Review](images/css-guideline/image-2.png)](images/css-guideline/image-2.png)
 
   - #### ⚙️Utility 
+      ```
+      _hidden.sass
+      _color.sass
+      _fontsize.sass
+      _clearfix.sass
+      ```
+       - Prevents the number of Components and Project Objects from increasing unnecessarily.
+       - The role of creating a space between adjacent modules such as .u-mb10 {margin-bottom: 10px;} instead of the margin that the Object itself should not have.
+       - Not all margins should be added in the Utility class.
+       - It should only serve as an aid. Used when there are few elements to define as Project or when use component alone.
+
+
+
 
 ### 🗳Names for files and classes
 
