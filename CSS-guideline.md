@@ -2,7 +2,7 @@
 
 <h1 align=center>CSS guideline<h1>
 
-### Review
+## Review
 
 [Review](images/css-guideline/image-1.png)
 
