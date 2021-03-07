@@ -18,6 +18,7 @@
     - [Introduction](#Introduction)
     - [Nesting](#Nesting)
     - [Modifier](#Modifier)
+    - [Classes for use with JavaScript](#Classes-for-use-with-JavaScript)
 
 ## FLOCSS 
 
@@ -284,6 +285,15 @@ In other words:
        <!--Button color difference + size difference modifier-->
        button.c-button.c-button--blue.c-button--small
         ``` 
+  ### Classes for use with JavaScript
+   - You should put 'is-' in prefix and define it.
+   - In this case, in order to prevent the style from being applied to changes to other Objects, **do not define the style in is-click itself, but always define the style in .c-button.is-click**.
+
+       ```sass 
+       <!--Button-->
+       button.c-button.is-click
+       ```
+
 
 
 
