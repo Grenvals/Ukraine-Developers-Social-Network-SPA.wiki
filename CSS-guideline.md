@@ -16,6 +16,8 @@
   - [Naming rules for files and classes](#Naming-rules-for-files-and-classes)
   - **BEM**
     - [Introduction](#Introduction)
+    - [Nesting](#Nesting)
+    - [Modifier](#Modifier)
 
 ## FLOCSS 
 
@@ -223,8 +225,10 @@ In other words:
        - modifier indicates a version difference or a temporary state.
        - modifier is connected with two hyphens.
        - modifier can be attached to both block and element. 
-  ### Rules 
+
+  ### Nesting 
    - **Element nesting is prohibited!** 
+       - **The names don’t depend on the DOM nesting.**
        - It's an anti-pattern because the element dependencies get more complicated. 
 
            ```sass
@@ -233,7 +237,6 @@ In other words:
              ul.block__list
                li.block__list__item
            ```
-       - **The names don’t depend on the DOM nesting.**
        - There are two correct methods. Please use them properly according to the situation.
            ```sass
            // Good
@@ -260,7 +263,7 @@ In other words:
          .block__element.another-block
            .another-block__element
        ```   
-   - Use element outside the block is prohibited!     
+   - **Use element outside the block is prohibited!**     
        ```sass
        // Bad
        .block
@@ -270,6 +273,8 @@ In other words:
          .another-block__element
          p.block__element   /* It's prohibited! Element can`t be use outside the block. 
        ```  
+
+  ### Modifier 
 
 
 
