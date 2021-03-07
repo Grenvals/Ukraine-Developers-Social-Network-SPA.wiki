@@ -251,24 +251,25 @@ In other words:
                  li.list__item
            ```
            Also, it is OK to put another block inside the block like in the correct pattern 2. In this case, list can be reused as a similar UI part outside the block.
-       - **Blocks can include other blocks, also a block**
 
-           ```sass
-           // Good
-           .block
-             .block__element.another-block
-               .another-block__element
-           ```   
-       - Use element outside the block is prohibited!     
-           ```sass
-           // Bad
-           .block
-             .block__element
+   - **Blocks can include other blocks**
 
-           .another-block
-             .another-block__element
-             .block__element   /* is prohibited! Element can`t be use outside the block. 
-           ```  
+       ```sass
+       // Good
+       .block
+         .block__element.another-block
+           .another-block__element
+       ```   
+   - Use element outside the block is prohibited!     
+       ```sass
+       // Bad
+       .block
+         p.block__element
+
+       .another-block
+         .another-block__element
+         p.block__element   /* It's prohibited! Element can`t be use outside the block. 
+       ```  
 
 
 
