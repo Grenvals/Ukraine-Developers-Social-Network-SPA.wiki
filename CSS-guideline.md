@@ -7,7 +7,7 @@
     - [Basic concept](#Basic-concept)
     - [File structure](#File-structure)
     - [Foundation](#Foundation)
-    - [Foundation](#Foundation)
+    - [Layout](#Layout)
     - [Foundation](#Foundation)
     - [Foundation](#Foundation)
     - [Foundation](#Foundation)
@@ -84,6 +84,20 @@ style
     width:100px
     height:50px
 ```
+
+ - **_header.sass** - defines the style of the header. + 
+   - **l-nav.sass** - depending on the screen structure, nav may be included in l-header as p-nav, but if the outline of l- is easier to do, Layout is okay.
+
+ - **_main.sass** - defines a common style for the main content area
+
+   - Offsets and margins for fixed headers, etc.
+   - Here, only the common top, bottom, left, and right margins are defined.
+
+ - **_container.sass** - specifies the content width in the main area of the site.
+
+ - **_footer.sass** - define the style of the footer area.
+
+
 
 
 
