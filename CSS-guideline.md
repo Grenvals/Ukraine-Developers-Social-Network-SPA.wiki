@@ -8,7 +8,7 @@
     - [File structure](#File-structure)
     - [Foundation](#Foundation)
     - [Layout](#Layout)
-    - [Foundation](#Foundation)
+    - [Object](#Object)
     - [Foundation](#Foundation)
     - [Foundation](#Foundation)
   - **BEM**
@@ -97,6 +97,7 @@ style
 
  - **_footer.sass** - define the style of the footer area.
 
+### 📦 Object
 
 
 
