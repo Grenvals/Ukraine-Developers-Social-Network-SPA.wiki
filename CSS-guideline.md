@@ -203,7 +203,81 @@ In other words:
    BEM (Block, Element, Modifier) is a component-based approach to web development. The idea behind it is to divide the user interface into independent blocks. This makes interface development easy and fast even with a complex UI, and it allows reuse of existing code without copying and pasting. 
    - BEM Quick start - [Introduction](https://en.bem.info/methodology/quick-start/)
    - Differences in naming conventions between BEM and MindBEMding - [MindBEMding](https://shinkufencer.hateblo.jp/entry/2018/11/05/184131)
-  ### Base form
+  ### Base form 
+   - Block with element 
+
+       ```sass
+       .block
+         span.block__element
+       ```
+       - Usually, id is not used and it's specified by class.
+       - Block is the smallest part of UI.
+       - Element indicates the component of block.
+       - The block and element are connected by two underscores.
+   - Block with modifiers
+
+       ```sass
+       .block.block--modifier
+         span.block__element.block__element--modifier
+       ``` 
+       - modifier indicates a version difference or a temporary state.
+       - modifier is connected with two hyphens.
+       - modifier can be attached to both block and element. 
+  ### Rules 
+   - **Element nesting is prohibited!** 
+       - It's an anti-pattern because the element dependencies get more complicated. 
+
+           ```sass
+           // Bad
+           .block
+             ul.block__list
+               li.block__list__item
+           ```
+       - **The names don’t depend on the DOM nesting.**
+       - There are two correct methods. Please use them properly according to the situation.
+           ```sass
+           // Good
+           .block 
+             ul.block__list
+               li.block__list-item  
+           ``` 
+           It's OK to have element of the same level inside element as in correct pattern 1. In this case, the list cannot be reused outside the block.
+
+           ```sass
+           // Good
+           .block
+             .block__list
+               ul.list
+                 li.list__item
+           ```
+           Also, it is OK to put another block inside the block like in the correct pattern 2. In this case, list can be reused as a similar UI part outside the block.
+       - **Blocks can include other blocks, also a block**
+
+           ```sass
+           // Good
+           .block
+             .block__element.another-block
+               .another-block__element
+           ```   
+       - Use element outside the block is prohibited!     
+           ```sass
+           // Bad
+           .block
+             .block__element
+
+           .another-block
+             .another-block__element
+             .block__element   /* is prohibited! Element can`t be use outside the block. 
+           ```  
+
+
+
+
+
+
+
+
+
 
       
 
