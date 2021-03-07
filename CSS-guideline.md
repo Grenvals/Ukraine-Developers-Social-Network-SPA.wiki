@@ -152,7 +152,7 @@ In other words:
 
               - (When increasing wasabi) ↓ By doing this, you can use [Wasabi large serving] many times alone.
 
-              [![Review](images/css-guideline/image-1.png)](images/css-guideline/image-2.png)
+              [![Review](images/css-guideline/image-2.png)](images/css-guideline/image-2.png)
 
       
 
