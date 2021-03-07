@@ -98,6 +98,29 @@ style
 
 ### 📦Object
  All repeating visual patterns throughout the site are defined as Objects.
+  - **Component**
+     - Defines a small unit module as a reusable pattern.
+     - **!!! Margins and positions are not defined !!!**. They should be treated as parts to the last 
+
+```html
+ <div className="c-card">
+   <div className="c-card__button c-button"></div>
+ </div>
+```
+```sass
+//Bad
+.c-button
+   margin-bottom: 30px
+   margin-left: 20px
+
+//Good
+.c-card
+  display: flex
+  &__button
+    margin-bottom: 30px
+    margin-left: 20px
+```
+
 
 
 
