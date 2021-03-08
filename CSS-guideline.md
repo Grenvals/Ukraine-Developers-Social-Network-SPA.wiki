@@ -310,7 +310,7 @@ In other words:
          .another-block__element
          p.block__element   /* It's prohibited! Element can`t be use outside the block. 
        ```  
-   - **Please never mix blocks! The styles for the block should always be in one place**. If we need modification, we can use modifiers, or create another block. **Mixing blocks will always lead to  bugs in the future and uncontrolled behavior!!** 
+   - **Please never mix blocks! The styles for the block should always be in one place. If we need modification, we can use modifiers, or create another block. Mixing blocks will always lead to  bugs in the future and uncontrolled behavior!!** 
 
        ```slim
        // Bad - profile page and media component styles mix
