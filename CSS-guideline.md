@@ -367,7 +367,26 @@ In other words:
 
        <!--Button color difference + size difference modifier-->
        button.c-button.c-button--blue.c-button--small
-        ``` 
+       ``` 
+
+  ### Extends 
+   - Please, don`t use @extend for blocks. It speeds up writing, but will create problem in the future and is difficult to understand and find all styles and dependences. For example, if we change the styles of the block from which other blocks are inherited, we will get some bugs. 
+
+       ```slim 
+       // Not good
+       .c-button
+         ...
+       .c-button--blue
+         @extend .c-button
+         background-color: blue
+
+       // Good 
+       .c-button  // in layout (.c-button.c-button--blue)
+         &--blue
+           background-color: blue
+       ```
+   - Please use modifiers or create a new block instead @extend. 
+    
   ### Classes for use with JavaScript
    - You should put **'is-'** in prefix and define it.
    - In this case, in order to prevent the style from being applied to changes to other Objects, **do not define the style in is-click itself, but always define the style in .c-button.is-click**.
