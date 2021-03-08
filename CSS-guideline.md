@@ -264,14 +264,41 @@ In other words:
          .block__element.another-block
            .another-block__element
        ```
-   - **If the block is element of another block, then we can set the following set of parameters to the element: position, display, visibility, opacity, margin, add animation. If we need to change styles, please use modifiers or create another block!**
+   - **If a block is element of another block - we can set only position & visibility parameters to the element(position, display, visibility, opacity, margin, top, left, right, bottom). If we need to change styles, please use modifiers or create another block!**
 
-   ```slim
-       // Good
+       ```slim
        .block
          .block__element.another-block
            .another-block__element
-   ```
+       ```
+       ```sass
+       // Bad
+       .block
+         &__element
+           color: #556454
+
+       // Bad
+       .another-block
+         margin-left: 30px
+
+       // Bad
+       .block 
+         .another-block__element
+           margin-left: 30px
+           color: #536565
+
+       // Good
+       .block
+         &__element
+           margin-left: 30px
+
+       .another-block
+         color: #fff
+         &--green 
+           color: #556454 
+         &__element
+           background: green
+       ```
    
    - **Use element outside the block is prohibited!**     
        ```slim
