@@ -173,7 +173,7 @@ In other words:
        - It should only serve as an aid. Used when there are few elements to define as Project or when use component alone.
 
 ## 🗳Naming rules for files and classes
-   - Filenames start with a **(_) underscore**, according to the rails asset pipeline style.
+   - **Filenames start with a (_) underscore, according to the rails asset pipeline style.**
 
        ```
        //File name
@@ -182,7 +182,7 @@ In other words:
        _button.sass
        _card.sass
        ```
-   - **Prefix** - Put a prefix with **{initial letter} +- (hyphen)** in the class name to make it easier to judge which one is which, such as **l- for layout** and **c- for Component**.
+   - **Prefix - Put a prefix with {initial letter} +- (hyphen) in the class name to make it easier to judge which one is which, such as l- for layout and c- for Component**.
 
        ```slim
        //class name
@@ -191,7 +191,7 @@ In other words:
        .c-button
        .p-card
        ```
-   - Do not use abbreviations and short names. The names should reflect the purpose of the component and be understandable. 
+   - **Do not use abbreviations and short names. The names should reflect the purpose of the component and be understandable.** 
 
        ```slim
        //bad
@@ -207,7 +207,7 @@ In other words:
    - BEM Quick start - [Introduction](https://en.bem.info/methodology/quick-start/)
    - Differences in naming conventions between BEM and MindBEMding - [MindBEMding](https://shinkufencer.hateblo.jp/entry/2018/11/05/184131)
   ### Base form 
-   - Block with element 
+   - **Block with element** 
 
        ```slim
        .block
@@ -217,7 +217,7 @@ In other words:
        - Block is the smallest part of UI.
        - Element indicates the component of block.
        - The block and element are connected by two underscores.
-   - Block with modifiers
+   - **Block with modifiers**
 
        ```slim
        .block.block--modifier
