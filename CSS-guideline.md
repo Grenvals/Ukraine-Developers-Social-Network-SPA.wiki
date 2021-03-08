@@ -184,7 +184,7 @@ In other words:
        ```
    - **Prefix** - Put a prefix with **{initial letter} +- (hyphen)** in the class name to make it easier to judge which one is which, such as **l- for layout** and **c- for Component**.
 
-       ```html
+       ```slim
        //class name
        .l-header
        .l-footer
@@ -193,7 +193,7 @@ In other words:
        ```
    - Do not use abbreviations and short names. The names should reflect the purpose of the component and be understandable. 
 
-       ```html
+       ```slim
        //bad
        .c-nb
 
@@ -209,7 +209,7 @@ In other words:
   ### Base form 
    - Block with element 
 
-       ```html
+       ```slim
        .block
          span.block__element
        ```
@@ -219,7 +219,7 @@ In other words:
        - The block and element are connected by two underscores.
    - Block with modifiers
 
-       ```html
+       ```slim
        .block.block--modifier
          span.block__element.block__element--modifier
        ``` 
@@ -232,14 +232,14 @@ In other words:
        - **The names don’t depend on the DOM nesting.**
        - It's an anti-pattern because the element dependencies get more complicated. 
 
-           ```html
+           ```slim
            // Bad
            .block
              ul.block__list
                li.block__list__item
            ```
        - There are two correct methods. Please use them properly according to the situation.
-           ```html
+           ```slim
            // Good
            .block 
              ul.block__list
@@ -247,7 +247,7 @@ In other words:
            ``` 
            It's OK to have element of the same level inside element as in correct pattern 1. In this case, the list cannot be reused outside the block.
 
-           ```html
+           ```slim
            // Good
            .block
              .block__list
@@ -258,7 +258,7 @@ In other words:
 
    - **Blocks can include other blocks**
 
-       ```html
+       ```slim
        // Good
        .block
          .block__element.another-block
@@ -266,7 +266,7 @@ In other words:
        ```
    - **If the block is element of another block, then we can set the following set of parameters to the element: position, display, visibility, opacity, margin, add animation. If we need to change styles, please use modifiers or create another block!**
 
-   ```html
+   ```slim
        // Good
        .block
          .block__element.another-block
@@ -274,7 +274,7 @@ In other words:
    ```
    
    - **Use element outside the block is prohibited!**     
-       ```sass
+       ```slim
        // Bad
        .block
          p.block__element
@@ -285,7 +285,7 @@ In other words:
        ```  
    - **Please never mix blocks!. The styles for the block should always be in one place**. If we need modification, we can use modifiers, or create another block. **Mixing blocks will always lead to  bugs in the future and uncontrolled behavior!!** 
 
-       ```html
+       ```slim
        // Bad - profile and media styles mix
        .p-profile.c-media
          img.p-profile__avatar.c-media__image src="user.jpg"
@@ -306,7 +306,7 @@ In other words:
   ### Modifier 
    - You can add up to two modifier classes.
 
-       ```html
+       ```slim
        <!--Button-->
        button.c-button
 
@@ -317,7 +317,7 @@ In other words:
    - You should put **'is-'** in prefix and define it.
    - In this case, in order to prevent the style from being applied to changes to other Objects, **do not define the style in is-click itself, but always define the style in .c-button.is-click**.
 
-       ```html 
+       ```slim 
        <!--Button-->
        button.c-button.is-click
        ```
