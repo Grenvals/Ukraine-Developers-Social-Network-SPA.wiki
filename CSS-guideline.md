@@ -326,7 +326,7 @@ In other words:
        // Good 
        .p-profile
          .p-profile__media.c-media 
-           img.c-media __avatar
+           img.c-media__avatar
          .p-profile__body 
        ```  
 
