@@ -267,37 +267,37 @@ In other words:
    - **If a block is element of another block - we can set only position & visibility parameters to the element(position, display, visibility, opacity, margin, top, left, right, bottom). If we need to change styles, please use modifiers or create another block!**
 
        ```slim
-       .block
-         .block__element.another-block
-           .another-block__element
+       .another-block
+         .another-block__element.block
+           .block__element
        ```
        ```sass
        // Bad
-       .block
+       .another-block
          &__element
            color: #556454
 
        // Bad
-       .another-block
+       .block
          margin-left: 30px
 
        // Bad
-       .block 
-         .another-block__element
+       .another-block 
+         .block__element
            margin-left: 30px
            color: #536565
 
        // Good
-       .block
+       .another-block
          &__element
            margin-left: 30px
 
-       .another-block
+       .block
          color: #fff
          &--green 
            color: #556454 
          &__element
-           background: green
+           background: #fff
        ```
    
    - **Use element outside the block is prohibited!**     
