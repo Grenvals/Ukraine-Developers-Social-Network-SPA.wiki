@@ -329,6 +329,34 @@ In other words:
            img.c-media__avatar
          .p-profile__body 
        ```  
+  ### Cascading 
+   - Cascading is a mechanism that defines the "strength" relationship of declarations when there are multiple declarations for a property of an element so that only one of them is valid.
+   - Cascading between modules and cascading using selectors whose parents are other modules is prohibited.
+   - This is because it should be able to be reused independently as a module without depending on a specific module, and by mixing it should not behave unexpectedly for other developers. In other words, it is NG to define a style in another Project that has a Project as a parent as shown below.
+       ```slim 
+       // Example of bad component
+       .c-button
+          color: #321234
+          …
+
+       .c-dialog > .c-button
+         color: 355444
+       /*Only the style for c-button that has c-dialog as a parent is specified! No good!*/
+       ```
+       However, it is OK for Project to change Component's
+       When managing a group of Components as an Object in Project, you may change the Component that has Project as the parent to adjust the margins etc. when defining it, but be sure to change the class name.
+
+       ```slim 
+       // Good
+       .c-button
+          &--green 
+            color: #554545
+        …
+
+       .c-dialog
+          &__button 
+            margin-top: 30px
+       ```
 
   ### Modifier 
    - You can add up to two modifier classes.
