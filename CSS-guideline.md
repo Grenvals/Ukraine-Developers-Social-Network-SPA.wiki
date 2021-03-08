@@ -371,7 +371,7 @@ In other words:
        ``` 
 
   ### Extends 
-   - Please, don`t use @extend for blocks. It speeds up writing, but will create problem in the future and is difficult to understand and find all styles and dependences. For example, if we change the styles of the block from which other blocks are inherited, we will get some bugs. 
+   - Please, don`t use @extend for blocks. It speeds up writing, but will create some problems in the future and is difficult to understand and find all styles and dependences. For example, if we change the styles of the block and some other blocks are inherited it, we will get some bugs. 
 
        ```slim 
        // Not good
@@ -387,6 +387,7 @@ In other words:
            background-color: blue
        ```
    - Please use modifiers or create a new block instead @extend. 
+       [BEM modifiers: multiple classes vs @extend](https://www.bensmithett.com/bem-modifiers-multiple-classes-vs-extend/)
     
   ### Classes for use with JavaScript
    - You should put **'is-'** in prefix and define it.
