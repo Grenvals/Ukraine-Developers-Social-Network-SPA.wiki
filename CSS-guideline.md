@@ -19,6 +19,7 @@
     - [Nesting](#Nesting)
     - [Modifier](#Modifier)
     - [Classes for use with JavaScript](#Classes-for-use-with-JavaScript)
+    - [Extends](#Extends)
 
 ## FLOCSS 
 
